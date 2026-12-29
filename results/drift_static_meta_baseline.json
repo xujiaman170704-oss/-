@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 7,
+    "utility": 0.642,
+    "success_rate": 0.71,
+    "avg_steps": 1.7
+  },
+  {
+    "seed": 17,
+    "utility": 0.636,
+    "success_rate": 0.715,
+    "avg_steps": 1.975
+  },
+  {
+    "seed": 27,
+    "utility": 0.63,
+    "success_rate": 0.71,
+    "avg_steps": 2.0
+  },
+  {
+    "seed": 37,
+    "utility": 0.6558,
+    "success_rate": 0.725,
+    "avg_steps": 1.73
+  },
+  {
+    "seed": 47,
+    "utility": 0.6684,
+    "success_rate": 0.74,
+    "avg_steps": 1.79
+  }
+]

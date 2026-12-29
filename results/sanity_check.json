@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "harness_private_field_free": true,
+    "optimization_test_reads_zero": true,
+    "frozen_router_hash_unchanged": true,
+    "stale_mode_1_costs_step": true,
+    "verify_recovery_corrects_silent_error": true,
+    "a2_uses_last_candidate": true,
+    "feedback_scale_normalized": true,
+    "meta_zero_noop": true,
+    "meta_multi_context": true,
+    "b2_true_global_search": true,
+    "real_curves_and_auc": true,
+    "no_100pct_saturation": true
+  },
+  "all_pass": true,
+  "model_sha256": "8f0ce1a5849b2aad77cfb6187a2690d3e66f496484597bad396b56ffad3411a6",
+  "meta_context_count": 5,
+  "meta_noop_rate": 0.0
+}

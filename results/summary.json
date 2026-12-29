@@ -1,0 +1,366 @@
+{
+  "A1_no_feedback": {
+    "n": 5,
+    "evaluations": [
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "train": {
+      "utility": 0.65276,
+      "success_rate": 0.715,
+      "verified_rate": 0.0,
+      "avg_steps": 1.556,
+      "retry_rate": 0.048,
+      "budget_exceeded_rate": 0.016
+    },
+    "val": {
+      "utility": 0.6500400000000001,
+      "success_rate": 0.712,
+      "verified_rate": 0.0,
+      "avg_steps": 1.549,
+      "retry_rate": 0.048,
+      "budget_exceeded_rate": 0.015000000000000001
+    },
+    "test_id": {
+      "utility": 0.65756,
+      "success_rate": 0.719,
+      "verified_rate": 0.0,
+      "avg_steps": 1.536,
+      "retry_rate": 0.046,
+      "budget_exceeded_rate": 0.01
+    },
+    "test_ood": {
+      "utility": 0.58216,
+      "success_rate": 0.648,
+      "verified_rate": 0.0,
+      "avg_steps": 1.646,
+      "retry_rate": 0.05,
+      "budget_exceeded_rate": 0.034
+    },
+    "online_auc_mean": 0.5850745911949686,
+    "online_auc_sd": 0.049184761268011225,
+    "best_so_far_auc_mean": 0.592562893081761,
+    "best_so_far_auc_sd": 0.04957293537047411,
+    "budget_slices": {
+      "20": 0.51932,
+      "60": 0.5886,
+      "120": 0.6500400000000001,
+      "160": 0.6500400000000001
+    }
+  },
+  "A2_no_elitism": {
+    "n": 5,
+    "evaluations": [
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "train": {
+      "utility": 0.55908,
+      "success_rate": 0.621,
+      "verified_rate": 0.0,
+      "avg_steps": 1.548,
+      "retry_rate": 0.091,
+      "budget_exceeded_rate": 0.031
+    },
+    "val": {
+      "utility": 0.55256,
+      "success_rate": 0.614,
+      "verified_rate": 0.0,
+      "avg_steps": 1.536,
+      "retry_rate": 0.093,
+      "budget_exceeded_rate": 0.032
+    },
+    "test_id": {
+      "utility": 0.55568,
+      "success_rate": 0.616,
+      "verified_rate": 0.0,
+      "avg_steps": 1.508,
+      "retry_rate": 0.091,
+      "budget_exceeded_rate": 0.028
+    },
+    "test_ood": {
+      "utility": 0.48836,
+      "success_rate": 0.5589999999999999,
+      "verified_rate": 0.001,
+      "avg_steps": 1.766,
+      "retry_rate": 0.10200000000000001,
+      "budget_exceeded_rate": 0.060000000000000005
+    },
+    "online_auc_mean": 0.45327672955974846,
+    "online_auc_sd": 0.046773527577105505,
+    "best_so_far_auc_mean": 0.4592217610062893,
+    "best_so_far_auc_sd": 0.049379944688738936,
+    "budget_slices": {
+      "20": 0.3458,
+      "60": 0.41512,
+      "120": 0.60236,
+      "160": 0.60236
+    }
+  },
+  "B0_initial": {
+    "n": 5,
+    "evaluations": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "train": {
+      "utility": 0.32528,
+      "success_rate": 0.363,
+      "verified_rate": 0.0,
+      "avg_steps": 0.943,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.0
+    },
+    "val": {
+      "utility": 0.32776,
+      "success_rate": 0.365,
+      "verified_rate": 0.0,
+      "avg_steps": 0.931,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.0
+    },
+    "test_id": {
+      "utility": 0.32968000000000003,
+      "success_rate": 0.367,
+      "verified_rate": 0.0,
+      "avg_steps": 0.933,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.0
+    },
+    "test_ood": {
+      "utility": 0.24544,
+      "success_rate": 0.285,
+      "verified_rate": 0.0,
+      "avg_steps": 0.989,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.0
+    },
+    "online_auc_mean": 0.0,
+    "online_auc_sd": 0.0,
+    "best_so_far_auc_mean": 0.0,
+    "best_so_far_auc_sd": 0.0,
+    "budget_slices": {
+      "20": 0.32776,
+      "60": 0.32776,
+      "120": 0.32776,
+      "160": 0.32776
+    }
+  },
+  "B1_random_walk": {
+    "n": 5,
+    "evaluations": [
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "train": {
+      "utility": 0.50412,
+      "success_rate": 0.59,
+      "verified_rate": 0.16499999999999998,
+      "avg_steps": 2.234,
+      "retry_rate": 0.176,
+      "budget_exceeded_rate": 0.10400000000000001
+    },
+    "val": {
+      "utility": 0.50084,
+      "success_rate": 0.588,
+      "verified_rate": 0.159,
+      "avg_steps": 2.273,
+      "retry_rate": 0.181,
+      "budget_exceeded_rate": 0.113
+    },
+    "test_id": {
+      "utility": 0.50956,
+      "success_rate": 0.595,
+      "verified_rate": 0.174,
+      "avg_steps": 2.217,
+      "retry_rate": 0.166,
+      "budget_exceeded_rate": 0.096
+    },
+    "test_ood": {
+      "utility": 0.3894,
+      "success_rate": 0.484,
+      "verified_rate": 0.142,
+      "avg_steps": 2.548,
+      "retry_rate": 0.215,
+      "budget_exceeded_rate": 0.171
+    },
+    "online_auc_mean": 0.4926675471698113,
+    "online_auc_sd": 0.03293631883159524,
+    "best_so_far_auc_mean": 0.5695393710691824,
+    "best_so_far_auc_sd": 0.05026679947662314,
+    "budget_slices": {
+      "20": 0.52428,
+      "60": 0.54276,
+      "120": 0.63396,
+      "160": 0.6504
+    }
+  },
+  "B2_random_search": {
+    "n": 5,
+    "evaluations": [
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "train": {
+      "utility": 0.6828,
+      "success_rate": 0.746,
+      "verified_rate": 0.007000000000000001,
+      "avg_steps": 1.58,
+      "retry_rate": 0.195,
+      "budget_exceeded_rate": 0.021
+    },
+    "val": {
+      "utility": 0.69128,
+      "success_rate": 0.754,
+      "verified_rate": 0.009,
+      "avg_steps": 1.568,
+      "retry_rate": 0.2,
+      "budget_exceeded_rate": 0.022000000000000002
+    },
+    "test_id": {
+      "utility": 0.69316,
+      "success_rate": 0.755,
+      "verified_rate": 0.01,
+      "avg_steps": 1.546,
+      "retry_rate": 0.19,
+      "budget_exceeded_rate": 0.01
+    },
+    "test_ood": {
+      "utility": 0.63816,
+      "success_rate": 0.715,
+      "verified_rate": 0.006,
+      "avg_steps": 1.921,
+      "retry_rate": 0.241,
+      "budget_exceeded_rate": 0.037
+    },
+    "online_auc_mean": 0.4877627672955975,
+    "online_auc_sd": 0.013968125713068257,
+    "best_so_far_auc_mean": 0.6822193710691824,
+    "best_so_far_auc_sd": 0.007605295694837227,
+    "budget_slices": {
+      "20": 0.66096,
+      "60": 0.68864,
+      "120": 0.69128,
+      "160": 0.69128
+    }
+  },
+  "RSI_Heuristic": {
+    "n": 5,
+    "evaluations": [
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "train": {
+      "utility": 0.65888,
+      "success_rate": 0.715,
+      "verified_rate": 0.0,
+      "avg_steps": 1.403,
+      "retry_rate": 0.094,
+      "budget_exceeded_rate": 0.013
+    },
+    "val": {
+      "utility": 0.65552,
+      "success_rate": 0.711,
+      "verified_rate": 0.0,
+      "avg_steps": 1.387,
+      "retry_rate": 0.10200000000000001,
+      "budget_exceeded_rate": 0.008
+    },
+    "test_id": {
+      "utility": 0.6626799999999999,
+      "success_rate": 0.718,
+      "verified_rate": 0.0,
+      "avg_steps": 1.383,
+      "retry_rate": 0.08600000000000001,
+      "budget_exceeded_rate": 0.01
+    },
+    "test_ood": {
+      "utility": 0.58732,
+      "success_rate": 0.647,
+      "verified_rate": 0.0,
+      "avg_steps": 1.492,
+      "retry_rate": 0.098,
+      "budget_exceeded_rate": 0.029
+    },
+    "online_auc_mean": 0.5658084276729559,
+    "online_auc_sd": 0.046578482949635416,
+    "best_so_far_auc_mean": 0.5721776100628931,
+    "best_so_far_auc_sd": 0.04841309060978777,
+    "budget_slices": {
+      "20": 0.43164,
+      "60": 0.54776,
+      "120": 0.65552,
+      "160": 0.65552
+    }
+  },
+  "RSI_Meta": {
+    "n": 5,
+    "evaluations": [
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "train": {
+      "utility": 0.6892,
+      "success_rate": 0.751,
+      "verified_rate": 0.008,
+      "avg_steps": 1.545,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.021
+    },
+    "val": {
+      "utility": 0.6966399999999999,
+      "success_rate": 0.759,
+      "verified_rate": 0.008,
+      "avg_steps": 1.559,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.022000000000000002
+    },
+    "test_id": {
+      "utility": 0.69336,
+      "success_rate": 0.754,
+      "verified_rate": 0.011,
+      "avg_steps": 1.516,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.014
+    },
+    "test_ood": {
+      "utility": 0.64644,
+      "success_rate": 0.72,
+      "verified_rate": 0.006,
+      "avg_steps": 1.839,
+      "retry_rate": 0.0,
+      "budget_exceeded_rate": 0.05
+    },
+    "online_auc_mean": 0.6213677987421383,
+    "online_auc_sd": 0.01598041744829968,
+    "best_so_far_auc_mean": 0.6541758490566038,
+    "best_so_far_auc_sd": 0.016139581134276864,
+    "budget_slices": {
+      "20": 0.53404,
+      "60": 0.69416,
+      "120": 0.6966399999999999,
+      "160": 0.6966399999999999
+    }
+  }
+}

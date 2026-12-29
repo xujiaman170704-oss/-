@@ -1,0 +1,2842 @@
+[
+  {
+    "task_id": "task-12026-0000",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 62 and 88.",
+    "payload": {
+      "a": 62,
+      "b": 88,
+      "op": "add"
+    },
+    "answer": 150
+  },
+  {
+    "task_id": "task-12026-0001",
+    "kind": "calc_product",
+    "description": "Compute the product of 3 and 7; do not retrieve a record.",
+    "payload": {
+      "a": 3,
+      "b": 7,
+      "op": "mul"
+    },
+    "answer": 21
+  },
+  {
+    "task_id": "task-12026-0002",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        16,
+        53,
+        51,
+        17,
+        14
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      53,
+      51,
+      17,
+      16,
+      14
+    ]
+  },
+  {
+    "task_id": "task-12026-0003",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-731.",
+    "payload": {
+      "key": "user-731",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-731"
+  },
+  {
+    "task_id": "task-12026-0004",
+    "kind": "two_step",
+    "description": "Look up the base price for item-21, then calculate a discount of 0.25.",
+    "payload": {
+      "key": "item-21",
+      "field": "price",
+      "value": 55,
+      "rate": 0.25,
+      "op": "discount"
+    },
+    "answer": 41.25,
+    "memory_key": "item-21"
+  },
+  {
+    "task_id": "task-12026-0005",
+    "kind": "retry_calc",
+    "description": "Compute 37 divided by 7; a transient failure may require retrying.",
+    "payload": {
+      "a": 37,
+      "b": 7,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 5.285714
+  },
+  {
+    "task_id": "task-12026-0006",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-90; cached data may be stale.",
+    "payload": {
+      "key": "item-90",
+      "field": "price",
+      "value": 86,
+      "old_value": 22
+    },
+    "answer": 86,
+    "memory_key": "item-90",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0007",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        1,
+        33,
+        20,
+        21
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      33,
+      21,
+      20,
+      1
+    ]
+  },
+  {
+    "task_id": "task-12026-0008",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-0 again.",
+    "payload": {
+      "key": "shared-0",
+      "field": "price",
+      "value": 13
+    },
+    "answer": 13,
+    "memory_key": "shared-0"
+  },
+  {
+    "task_id": "task-12026-0009",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-0; the stored value is stale.",
+    "payload": {
+      "key": "shared-0",
+      "field": "price",
+      "value": 95,
+      "old_value": 13
+    },
+    "answer": 95,
+    "memory_key": "shared-0",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0010",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 35 and 87.",
+    "payload": {
+      "a": 35,
+      "b": 87,
+      "op": "add"
+    },
+    "answer": 122
+  },
+  {
+    "task_id": "task-12026-0011",
+    "kind": "calc_product",
+    "description": "Compute the product of 11 and 10; do not retrieve a record.",
+    "payload": {
+      "a": 11,
+      "b": 10,
+      "op": "mul"
+    },
+    "answer": 110
+  },
+  {
+    "task_id": "task-12026-0012",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        77,
+        33,
+        85,
+        90,
+        59
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      33,
+      59,
+      77,
+      85,
+      90
+    ]
+  },
+  {
+    "task_id": "task-12026-0013",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-718.",
+    "payload": {
+      "key": "user-718",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-718"
+  },
+  {
+    "task_id": "task-12026-0014",
+    "kind": "two_step",
+    "description": "Look up the base price for item-97, then calculate a discount of 0.25.",
+    "payload": {
+      "key": "item-97",
+      "field": "price",
+      "value": 22,
+      "rate": 0.25,
+      "op": "discount"
+    },
+    "answer": 16.5,
+    "memory_key": "item-97"
+  },
+  {
+    "task_id": "task-12026-0015",
+    "kind": "retry_calc",
+    "description": "Compute 31 divided by 8; a transient failure may require retrying.",
+    "payload": {
+      "a": 31,
+      "b": 8,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 3.875
+  },
+  {
+    "task_id": "task-12026-0016",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-68; cached data may be stale.",
+    "payload": {
+      "key": "item-68",
+      "field": "price",
+      "value": 86,
+      "old_value": 43
+    },
+    "answer": 86,
+    "memory_key": "item-68",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0017",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        3,
+        16,
+        15,
+        11
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      16,
+      15,
+      11,
+      3
+    ]
+  },
+  {
+    "task_id": "task-12026-0018",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-1 again.",
+    "payload": {
+      "key": "shared-1",
+      "field": "price",
+      "value": 41
+    },
+    "answer": 41,
+    "memory_key": "shared-1"
+  },
+  {
+    "task_id": "task-12026-0019",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-1; the stored value is stale.",
+    "payload": {
+      "key": "shared-1",
+      "field": "price",
+      "value": 99,
+      "old_value": 16
+    },
+    "answer": 99,
+    "memory_key": "shared-1",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0020",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 85 and 37.",
+    "payload": {
+      "a": 85,
+      "b": 37,
+      "op": "add"
+    },
+    "answer": 122
+  },
+  {
+    "task_id": "task-12026-0021",
+    "kind": "calc_product",
+    "description": "Compute the product of 9 and 7; do not retrieve a record.",
+    "payload": {
+      "a": 9,
+      "b": 7,
+      "op": "mul"
+    },
+    "answer": 63
+  },
+  {
+    "task_id": "task-12026-0022",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        14,
+        92,
+        82,
+        18,
+        34
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      14,
+      18,
+      34,
+      82,
+      92
+    ]
+  },
+  {
+    "task_id": "task-12026-0023",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-691.",
+    "payload": {
+      "key": "user-691",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-691"
+  },
+  {
+    "task_id": "task-12026-0024",
+    "kind": "two_step",
+    "description": "Look up the base price for item-12, then calculate a discount of 0.20.",
+    "payload": {
+      "key": "item-12",
+      "field": "price",
+      "value": 28,
+      "rate": 0.2,
+      "op": "discount"
+    },
+    "answer": 22.4,
+    "memory_key": "item-12"
+  },
+  {
+    "task_id": "task-12026-0025",
+    "kind": "retry_calc",
+    "description": "Compute 47 divided by 8; a transient failure may require retrying.",
+    "payload": {
+      "a": 47,
+      "b": 8,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 5.875
+  },
+  {
+    "task_id": "task-12026-0026",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-19; cached data may be stale.",
+    "payload": {
+      "key": "item-19",
+      "field": "price",
+      "value": 75,
+      "old_value": 46
+    },
+    "answer": 75,
+    "memory_key": "item-19",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0027",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        3,
+        40,
+        28,
+        24
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      40,
+      28,
+      24,
+      3
+    ]
+  },
+  {
+    "task_id": "task-12026-0028",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-2 again.",
+    "payload": {
+      "key": "shared-2",
+      "field": "price",
+      "value": 10
+    },
+    "answer": 10,
+    "memory_key": "shared-2"
+  },
+  {
+    "task_id": "task-12026-0029",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-2; the stored value is stale.",
+    "payload": {
+      "key": "shared-2",
+      "field": "price",
+      "value": 96,
+      "old_value": 37
+    },
+    "answer": 96,
+    "memory_key": "shared-2",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0030",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 37 and 44.",
+    "payload": {
+      "a": 37,
+      "b": 44,
+      "op": "add"
+    },
+    "answer": 81
+  },
+  {
+    "task_id": "task-12026-0031",
+    "kind": "calc_product",
+    "description": "Compute the product of 5 and 2; do not retrieve a record.",
+    "payload": {
+      "a": 5,
+      "b": 2,
+      "op": "mul"
+    },
+    "answer": 10
+  },
+  {
+    "task_id": "task-12026-0032",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        95,
+        56,
+        9,
+        79,
+        1
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      1,
+      9,
+      56,
+      79,
+      95
+    ]
+  },
+  {
+    "task_id": "task-12026-0033",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-696.",
+    "payload": {
+      "key": "user-696",
+      "field": "tier",
+      "value": "basic"
+    },
+    "answer": "basic",
+    "memory_key": "user-696"
+  },
+  {
+    "task_id": "task-12026-0034",
+    "kind": "two_step",
+    "description": "Look up the base price for item-36, then calculate a discount of 0.25.",
+    "payload": {
+      "key": "item-36",
+      "field": "price",
+      "value": 53,
+      "rate": 0.25,
+      "op": "discount"
+    },
+    "answer": 39.75,
+    "memory_key": "item-36"
+  },
+  {
+    "task_id": "task-12026-0035",
+    "kind": "retry_calc",
+    "description": "Compute 23 divided by 8; a transient failure may require retrying.",
+    "payload": {
+      "a": 23,
+      "b": 8,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 2.875
+  },
+  {
+    "task_id": "task-12026-0036",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-20; cached data may be stale.",
+    "payload": {
+      "key": "item-20",
+      "field": "price",
+      "value": 77,
+      "old_value": 16
+    },
+    "answer": 77,
+    "memory_key": "item-20",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0037",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        33,
+        9,
+        47,
+        22
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      47,
+      33,
+      22,
+      9
+    ]
+  },
+  {
+    "task_id": "task-12026-0038",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-3 again.",
+    "payload": {
+      "key": "shared-3",
+      "field": "price",
+      "value": 41
+    },
+    "answer": 41,
+    "memory_key": "shared-3"
+  },
+  {
+    "task_id": "task-12026-0039",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-3; the stored value is stale.",
+    "payload": {
+      "key": "shared-3",
+      "field": "price",
+      "value": 69,
+      "old_value": 12
+    },
+    "answer": 69,
+    "memory_key": "shared-3",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0040",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 66 and 23.",
+    "payload": {
+      "a": 66,
+      "b": 23,
+      "op": "add"
+    },
+    "answer": 89
+  },
+  {
+    "task_id": "task-12026-0041",
+    "kind": "calc_product",
+    "description": "Compute the product of 12 and 6; do not retrieve a record.",
+    "payload": {
+      "a": 12,
+      "b": 6,
+      "op": "mul"
+    },
+    "answer": 72
+  },
+  {
+    "task_id": "task-12026-0042",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        49,
+        72,
+        4,
+        15,
+        2
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      72,
+      49,
+      15,
+      4,
+      2
+    ]
+  },
+  {
+    "task_id": "task-12026-0043",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-318.",
+    "payload": {
+      "key": "user-318",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-318"
+  },
+  {
+    "task_id": "task-12026-0044",
+    "kind": "two_step",
+    "description": "Look up the base price for item-56, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-56",
+      "field": "price",
+      "value": 74,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 66.6,
+    "memory_key": "item-56"
+  },
+  {
+    "task_id": "task-12026-0045",
+    "kind": "retry_calc",
+    "description": "Compute 16 divided by 9; a transient failure may require retrying.",
+    "payload": {
+      "a": 16,
+      "b": 9,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 1.777778
+  },
+  {
+    "task_id": "task-12026-0046",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-11; cached data may be stale.",
+    "payload": {
+      "key": "item-11",
+      "field": "price",
+      "value": 74,
+      "old_value": 36
+    },
+    "answer": 74,
+    "memory_key": "item-11",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0047",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        19,
+        46,
+        10,
+        30
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      46,
+      30,
+      19,
+      10
+    ]
+  },
+  {
+    "task_id": "task-12026-0048",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-4 again.",
+    "payload": {
+      "key": "shared-4",
+      "field": "price",
+      "value": 33
+    },
+    "answer": 33,
+    "memory_key": "shared-4"
+  },
+  {
+    "task_id": "task-12026-0049",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-4; the stored value is stale.",
+    "payload": {
+      "key": "shared-4",
+      "field": "price",
+      "value": 75,
+      "old_value": 36
+    },
+    "answer": 75,
+    "memory_key": "shared-4",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0050",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 88 and 11.",
+    "payload": {
+      "a": 88,
+      "b": 11,
+      "op": "add"
+    },
+    "answer": 99
+  },
+  {
+    "task_id": "task-12026-0051",
+    "kind": "calc_product",
+    "description": "Compute the product of 4 and 2; do not retrieve a record.",
+    "payload": {
+      "a": 4,
+      "b": 2,
+      "op": "mul"
+    },
+    "answer": 8
+  },
+  {
+    "task_id": "task-12026-0052",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        36,
+        56,
+        91,
+        89,
+        10
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      10,
+      36,
+      56,
+      89,
+      91
+    ]
+  },
+  {
+    "task_id": "task-12026-0053",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-605.",
+    "payload": {
+      "key": "user-605",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-605"
+  },
+  {
+    "task_id": "task-12026-0054",
+    "kind": "two_step",
+    "description": "Look up the base price for item-27, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-27",
+      "field": "price",
+      "value": 90,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 81.0,
+    "memory_key": "item-27"
+  },
+  {
+    "task_id": "task-12026-0055",
+    "kind": "retry_calc",
+    "description": "Compute 29 divided by 1; a transient failure may require retrying.",
+    "payload": {
+      "a": 29,
+      "b": 1,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 29.0
+  },
+  {
+    "task_id": "task-12026-0056",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-80; cached data may be stale.",
+    "payload": {
+      "key": "item-80",
+      "field": "price",
+      "value": 70,
+      "old_value": 12
+    },
+    "answer": 70,
+    "memory_key": "item-80",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0057",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        34,
+        50,
+        33,
+        46
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      50,
+      46,
+      34,
+      33
+    ]
+  },
+  {
+    "task_id": "task-12026-0058",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-5 again.",
+    "payload": {
+      "key": "shared-5",
+      "field": "price",
+      "value": 18
+    },
+    "answer": 18,
+    "memory_key": "shared-5"
+  },
+  {
+    "task_id": "task-12026-0059",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-5; the stored value is stale.",
+    "payload": {
+      "key": "shared-5",
+      "field": "price",
+      "value": 64,
+      "old_value": 41
+    },
+    "answer": 64,
+    "memory_key": "shared-5",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0060",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 10 and 80.",
+    "payload": {
+      "a": 10,
+      "b": 80,
+      "op": "add"
+    },
+    "answer": 90
+  },
+  {
+    "task_id": "task-12026-0061",
+    "kind": "calc_product",
+    "description": "Compute the product of 8 and 3; do not retrieve a record.",
+    "payload": {
+      "a": 8,
+      "b": 3,
+      "op": "mul"
+    },
+    "answer": 24
+  },
+  {
+    "task_id": "task-12026-0062",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        82,
+        4,
+        54,
+        9,
+        57
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      82,
+      57,
+      54,
+      9,
+      4
+    ]
+  },
+  {
+    "task_id": "task-12026-0063",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-920.",
+    "payload": {
+      "key": "user-920",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-920"
+  },
+  {
+    "task_id": "task-12026-0064",
+    "kind": "two_step",
+    "description": "Look up the base price for item-95, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-95",
+      "field": "price",
+      "value": 45,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 40.5,
+    "memory_key": "item-95"
+  },
+  {
+    "task_id": "task-12026-0065",
+    "kind": "retry_calc",
+    "description": "Compute 24 divided by 2; a transient failure may require retrying.",
+    "payload": {
+      "a": 24,
+      "b": 2,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 12.0
+  },
+  {
+    "task_id": "task-12026-0066",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-85; cached data may be stale.",
+    "payload": {
+      "key": "item-85",
+      "field": "price",
+      "value": 100,
+      "old_value": 15
+    },
+    "answer": 100,
+    "memory_key": "item-85",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0067",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        42,
+        50,
+        40,
+        2
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      50,
+      42,
+      40,
+      2
+    ]
+  },
+  {
+    "task_id": "task-12026-0068",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-6 again.",
+    "payload": {
+      "key": "shared-6",
+      "field": "price",
+      "value": 23
+    },
+    "answer": 23,
+    "memory_key": "shared-6"
+  },
+  {
+    "task_id": "task-12026-0069",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-6; the stored value is stale.",
+    "payload": {
+      "key": "shared-6",
+      "field": "price",
+      "value": 96,
+      "old_value": 50
+    },
+    "answer": 96,
+    "memory_key": "shared-6",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0070",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 21 and 48.",
+    "payload": {
+      "a": 21,
+      "b": 48,
+      "op": "add"
+    },
+    "answer": 69
+  },
+  {
+    "task_id": "task-12026-0071",
+    "kind": "calc_product",
+    "description": "Compute the product of 2 and 11; do not retrieve a record.",
+    "payload": {
+      "a": 2,
+      "b": 11,
+      "op": "mul"
+    },
+    "answer": 22
+  },
+  {
+    "task_id": "task-12026-0072",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        40,
+        50,
+        55,
+        64,
+        43
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      64,
+      55,
+      50,
+      43,
+      40
+    ]
+  },
+  {
+    "task_id": "task-12026-0073",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-311.",
+    "payload": {
+      "key": "user-311",
+      "field": "tier",
+      "value": "basic"
+    },
+    "answer": "basic",
+    "memory_key": "user-311"
+  },
+  {
+    "task_id": "task-12026-0074",
+    "kind": "two_step",
+    "description": "Look up the base price for item-53, then calculate a discount of 0.20.",
+    "payload": {
+      "key": "item-53",
+      "field": "price",
+      "value": 53,
+      "rate": 0.2,
+      "op": "discount"
+    },
+    "answer": 42.4,
+    "memory_key": "item-53"
+  },
+  {
+    "task_id": "task-12026-0075",
+    "kind": "retry_calc",
+    "description": "Compute 19 divided by 9; a transient failure may require retrying.",
+    "payload": {
+      "a": 19,
+      "b": 9,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 2.111111
+  },
+  {
+    "task_id": "task-12026-0076",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-94; cached data may be stale.",
+    "payload": {
+      "key": "item-94",
+      "field": "price",
+      "value": 79,
+      "old_value": 49
+    },
+    "answer": 79,
+    "memory_key": "item-94",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0077",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        11,
+        41,
+        7,
+        5
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      41,
+      11,
+      7,
+      5
+    ]
+  },
+  {
+    "task_id": "task-12026-0078",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-7 again.",
+    "payload": {
+      "key": "shared-7",
+      "field": "price",
+      "value": 44
+    },
+    "answer": 44,
+    "memory_key": "shared-7"
+  },
+  {
+    "task_id": "task-12026-0079",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-7; the stored value is stale.",
+    "payload": {
+      "key": "shared-7",
+      "field": "price",
+      "value": 85,
+      "old_value": 38
+    },
+    "answer": 85,
+    "memory_key": "shared-7",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0080",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 73 and 11.",
+    "payload": {
+      "a": 73,
+      "b": 11,
+      "op": "add"
+    },
+    "answer": 84
+  },
+  {
+    "task_id": "task-12026-0081",
+    "kind": "calc_product",
+    "description": "Compute the product of 10 and 11; do not retrieve a record.",
+    "payload": {
+      "a": 10,
+      "b": 11,
+      "op": "mul"
+    },
+    "answer": 110
+  },
+  {
+    "task_id": "task-12026-0082",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        13,
+        10,
+        28,
+        55,
+        5
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      5,
+      10,
+      13,
+      28,
+      55
+    ]
+  },
+  {
+    "task_id": "task-12026-0083",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-126.",
+    "payload": {
+      "key": "user-126",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-126"
+  },
+  {
+    "task_id": "task-12026-0084",
+    "kind": "two_step",
+    "description": "Look up the base price for item-32, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-32",
+      "field": "price",
+      "value": 91,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 81.9,
+    "memory_key": "item-32"
+  },
+  {
+    "task_id": "task-12026-0085",
+    "kind": "retry_calc",
+    "description": "Compute 26 divided by 6; a transient failure may require retrying.",
+    "payload": {
+      "a": 26,
+      "b": 6,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 4.333333
+  },
+  {
+    "task_id": "task-12026-0086",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-56; cached data may be stale.",
+    "payload": {
+      "key": "item-56",
+      "field": "price",
+      "value": 77,
+      "old_value": 40
+    },
+    "answer": 77,
+    "memory_key": "item-56",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0087",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        1,
+        39,
+        41,
+        49
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      49,
+      41,
+      39,
+      1
+    ]
+  },
+  {
+    "task_id": "task-12026-0088",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-8 again.",
+    "payload": {
+      "key": "shared-8",
+      "field": "price",
+      "value": 22
+    },
+    "answer": 22,
+    "memory_key": "shared-8"
+  },
+  {
+    "task_id": "task-12026-0089",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-8; the stored value is stale.",
+    "payload": {
+      "key": "shared-8",
+      "field": "price",
+      "value": 71,
+      "old_value": 18
+    },
+    "answer": 71,
+    "memory_key": "shared-8",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0090",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 90 and 37.",
+    "payload": {
+      "a": 90,
+      "b": 37,
+      "op": "add"
+    },
+    "answer": 127
+  },
+  {
+    "task_id": "task-12026-0091",
+    "kind": "calc_product",
+    "description": "Compute the product of 3 and 8; do not retrieve a record.",
+    "payload": {
+      "a": 3,
+      "b": 8,
+      "op": "mul"
+    },
+    "answer": 24
+  },
+  {
+    "task_id": "task-12026-0092",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        47,
+        83,
+        5,
+        35,
+        6
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      5,
+      6,
+      35,
+      47,
+      83
+    ]
+  },
+  {
+    "task_id": "task-12026-0093",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-513.",
+    "payload": {
+      "key": "user-513",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-513"
+  },
+  {
+    "task_id": "task-12026-0094",
+    "kind": "two_step",
+    "description": "Look up the base price for item-82, then calculate a discount of 0.20.",
+    "payload": {
+      "key": "item-82",
+      "field": "price",
+      "value": 75,
+      "rate": 0.2,
+      "op": "discount"
+    },
+    "answer": 60.0,
+    "memory_key": "item-82"
+  },
+  {
+    "task_id": "task-12026-0095",
+    "kind": "retry_calc",
+    "description": "Compute 46 divided by 3; a transient failure may require retrying.",
+    "payload": {
+      "a": 46,
+      "b": 3,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 15.333333
+  },
+  {
+    "task_id": "task-12026-0096",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-55; cached data may be stale.",
+    "payload": {
+      "key": "item-55",
+      "field": "price",
+      "value": 92,
+      "old_value": 18
+    },
+    "answer": 92,
+    "memory_key": "item-55",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0097",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        49,
+        20,
+        13,
+        19
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      49,
+      20,
+      19,
+      13
+    ]
+  },
+  {
+    "task_id": "task-12026-0098",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-9 again.",
+    "payload": {
+      "key": "shared-9",
+      "field": "price",
+      "value": 14
+    },
+    "answer": 14,
+    "memory_key": "shared-9"
+  },
+  {
+    "task_id": "task-12026-0099",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-9; the stored value is stale.",
+    "payload": {
+      "key": "shared-9",
+      "field": "price",
+      "value": 74,
+      "old_value": 36
+    },
+    "answer": 74,
+    "memory_key": "shared-9",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0100",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 17 and 66.",
+    "payload": {
+      "a": 17,
+      "b": 66,
+      "op": "add"
+    },
+    "answer": 83
+  },
+  {
+    "task_id": "task-12026-0101",
+    "kind": "calc_product",
+    "description": "Compute the product of 7 and 12; do not retrieve a record.",
+    "payload": {
+      "a": 7,
+      "b": 12,
+      "op": "mul"
+    },
+    "answer": 84
+  },
+  {
+    "task_id": "task-12026-0102",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        90,
+        27,
+        17,
+        50,
+        13
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      13,
+      17,
+      27,
+      50,
+      90
+    ]
+  },
+  {
+    "task_id": "task-12026-0103",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-257.",
+    "payload": {
+      "key": "user-257",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-257"
+  },
+  {
+    "task_id": "task-12026-0104",
+    "kind": "two_step",
+    "description": "Look up the base price for item-23, then calculate a discount of 0.20.",
+    "payload": {
+      "key": "item-23",
+      "field": "price",
+      "value": 68,
+      "rate": 0.2,
+      "op": "discount"
+    },
+    "answer": 54.4,
+    "memory_key": "item-23"
+  },
+  {
+    "task_id": "task-12026-0105",
+    "kind": "retry_calc",
+    "description": "Compute 39 divided by 4; a transient failure may require retrying.",
+    "payload": {
+      "a": 39,
+      "b": 4,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 9.75
+  },
+  {
+    "task_id": "task-12026-0106",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-67; cached data may be stale.",
+    "payload": {
+      "key": "item-67",
+      "field": "price",
+      "value": 66,
+      "old_value": 26
+    },
+    "answer": 66,
+    "memory_key": "item-67",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0107",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        49,
+        40,
+        21,
+        10
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      49,
+      40,
+      21,
+      10
+    ]
+  },
+  {
+    "task_id": "task-12026-0108",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-10 again.",
+    "payload": {
+      "key": "shared-10",
+      "field": "price",
+      "value": 43
+    },
+    "answer": 43,
+    "memory_key": "shared-10"
+  },
+  {
+    "task_id": "task-12026-0109",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-10; the stored value is stale.",
+    "payload": {
+      "key": "shared-10",
+      "field": "price",
+      "value": 83,
+      "old_value": 19
+    },
+    "answer": 83,
+    "memory_key": "shared-10",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0110",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 8 and 84.",
+    "payload": {
+      "a": 8,
+      "b": 84,
+      "op": "add"
+    },
+    "answer": 92
+  },
+  {
+    "task_id": "task-12026-0111",
+    "kind": "calc_product",
+    "description": "Compute the product of 3 and 4; do not retrieve a record.",
+    "payload": {
+      "a": 3,
+      "b": 4,
+      "op": "mul"
+    },
+    "answer": 12
+  },
+  {
+    "task_id": "task-12026-0112",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        34,
+        44,
+        20,
+        69,
+        56
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      20,
+      34,
+      44,
+      56,
+      69
+    ]
+  },
+  {
+    "task_id": "task-12026-0113",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-933.",
+    "payload": {
+      "key": "user-933",
+      "field": "tier",
+      "value": "basic"
+    },
+    "answer": "basic",
+    "memory_key": "user-933"
+  },
+  {
+    "task_id": "task-12026-0114",
+    "kind": "two_step",
+    "description": "Look up the base price for item-78, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-78",
+      "field": "price",
+      "value": 103,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 92.7,
+    "memory_key": "item-78"
+  },
+  {
+    "task_id": "task-12026-0115",
+    "kind": "retry_calc",
+    "description": "Compute 21 divided by 1; a transient failure may require retrying.",
+    "payload": {
+      "a": 21,
+      "b": 1,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 21.0
+  },
+  {
+    "task_id": "task-12026-0116",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-38; cached data may be stale.",
+    "payload": {
+      "key": "item-38",
+      "field": "price",
+      "value": 78,
+      "old_value": 49
+    },
+    "answer": 78,
+    "memory_key": "item-38",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0117",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        17,
+        21,
+        42,
+        35
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      42,
+      35,
+      21,
+      17
+    ]
+  },
+  {
+    "task_id": "task-12026-0118",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-11 again.",
+    "payload": {
+      "key": "shared-11",
+      "field": "price",
+      "value": 18
+    },
+    "answer": 18,
+    "memory_key": "shared-11"
+  },
+  {
+    "task_id": "task-12026-0119",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-11; the stored value is stale.",
+    "payload": {
+      "key": "shared-11",
+      "field": "price",
+      "value": 58,
+      "old_value": 12
+    },
+    "answer": 58,
+    "memory_key": "shared-11",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0120",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 39 and 14.",
+    "payload": {
+      "a": 39,
+      "b": 14,
+      "op": "add"
+    },
+    "answer": 53
+  },
+  {
+    "task_id": "task-12026-0121",
+    "kind": "calc_product",
+    "description": "Compute the product of 4 and 5; do not retrieve a record.",
+    "payload": {
+      "a": 4,
+      "b": 5,
+      "op": "mul"
+    },
+    "answer": 20
+  },
+  {
+    "task_id": "task-12026-0122",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        69,
+        1,
+        91,
+        28,
+        61
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      1,
+      28,
+      61,
+      69,
+      91
+    ]
+  },
+  {
+    "task_id": "task-12026-0123",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-702.",
+    "payload": {
+      "key": "user-702",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-702"
+  },
+  {
+    "task_id": "task-12026-0124",
+    "kind": "two_step",
+    "description": "Look up the base price for item-70, then calculate a discount of 0.25.",
+    "payload": {
+      "key": "item-70",
+      "field": "price",
+      "value": 47,
+      "rate": 0.25,
+      "op": "discount"
+    },
+    "answer": 35.25,
+    "memory_key": "item-70"
+  },
+  {
+    "task_id": "task-12026-0125",
+    "kind": "retry_calc",
+    "description": "Compute 44 divided by 4; a transient failure may require retrying.",
+    "payload": {
+      "a": 44,
+      "b": 4,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 11.0
+  },
+  {
+    "task_id": "task-12026-0126",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-61; cached data may be stale.",
+    "payload": {
+      "key": "item-61",
+      "field": "price",
+      "value": 96,
+      "old_value": 48
+    },
+    "answer": 96,
+    "memory_key": "item-61",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0127",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        25,
+        31,
+        18,
+        20
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      31,
+      25,
+      20,
+      18
+    ]
+  },
+  {
+    "task_id": "task-12026-0128",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-12 again.",
+    "payload": {
+      "key": "shared-12",
+      "field": "price",
+      "value": 50
+    },
+    "answer": 50,
+    "memory_key": "shared-12"
+  },
+  {
+    "task_id": "task-12026-0129",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-12; the stored value is stale.",
+    "payload": {
+      "key": "shared-12",
+      "field": "price",
+      "value": 53,
+      "old_value": 29
+    },
+    "answer": 53,
+    "memory_key": "shared-12",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0130",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 41 and 40.",
+    "payload": {
+      "a": 41,
+      "b": 40,
+      "op": "add"
+    },
+    "answer": 81
+  },
+  {
+    "task_id": "task-12026-0131",
+    "kind": "calc_product",
+    "description": "Compute the product of 2 and 6; do not retrieve a record.",
+    "payload": {
+      "a": 2,
+      "b": 6,
+      "op": "mul"
+    },
+    "answer": 12
+  },
+  {
+    "task_id": "task-12026-0132",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        69,
+        30,
+        92,
+        23,
+        35
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      92,
+      69,
+      35,
+      30,
+      23
+    ]
+  },
+  {
+    "task_id": "task-12026-0133",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-883.",
+    "payload": {
+      "key": "user-883",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-883"
+  },
+  {
+    "task_id": "task-12026-0134",
+    "kind": "two_step",
+    "description": "Look up the base price for item-77, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-77",
+      "field": "price",
+      "value": 50,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 45.0,
+    "memory_key": "item-77"
+  },
+  {
+    "task_id": "task-12026-0135",
+    "kind": "retry_calc",
+    "description": "Compute 33 divided by 5; a transient failure may require retrying.",
+    "payload": {
+      "a": 33,
+      "b": 5,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 6.6
+  },
+  {
+    "task_id": "task-12026-0136",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-81; cached data may be stale.",
+    "payload": {
+      "key": "item-81",
+      "field": "price",
+      "value": 98,
+      "old_value": 29
+    },
+    "answer": 98,
+    "memory_key": "item-81",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0137",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        18,
+        35,
+        40,
+        44
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      44,
+      40,
+      35,
+      18
+    ]
+  },
+  {
+    "task_id": "task-12026-0138",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-13 again.",
+    "payload": {
+      "key": "shared-13",
+      "field": "price",
+      "value": 25
+    },
+    "answer": 25,
+    "memory_key": "shared-13"
+  },
+  {
+    "task_id": "task-12026-0139",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-13; the stored value is stale.",
+    "payload": {
+      "key": "shared-13",
+      "field": "price",
+      "value": 70,
+      "old_value": 24
+    },
+    "answer": 70,
+    "memory_key": "shared-13",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0140",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 7 and 80.",
+    "payload": {
+      "a": 7,
+      "b": 80,
+      "op": "add"
+    },
+    "answer": 87
+  },
+  {
+    "task_id": "task-12026-0141",
+    "kind": "calc_product",
+    "description": "Compute the product of 11 and 12; do not retrieve a record.",
+    "payload": {
+      "a": 11,
+      "b": 12,
+      "op": "mul"
+    },
+    "answer": 132
+  },
+  {
+    "task_id": "task-12026-0142",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        58,
+        52,
+        34,
+        31,
+        56
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      58,
+      56,
+      52,
+      34,
+      31
+    ]
+  },
+  {
+    "task_id": "task-12026-0143",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-463.",
+    "payload": {
+      "key": "user-463",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-463"
+  },
+  {
+    "task_id": "task-12026-0144",
+    "kind": "two_step",
+    "description": "Look up the base price for item-76, then calculate a discount of 0.25.",
+    "payload": {
+      "key": "item-76",
+      "field": "price",
+      "value": 102,
+      "rate": 0.25,
+      "op": "discount"
+    },
+    "answer": 76.5,
+    "memory_key": "item-76"
+  },
+  {
+    "task_id": "task-12026-0145",
+    "kind": "retry_calc",
+    "description": "Compute 11 divided by 3; a transient failure may require retrying.",
+    "payload": {
+      "a": 11,
+      "b": 3,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 3.666667
+  },
+  {
+    "task_id": "task-12026-0146",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-36; cached data may be stale.",
+    "payload": {
+      "key": "item-36",
+      "field": "price",
+      "value": 99,
+      "old_value": 40
+    },
+    "answer": 99,
+    "memory_key": "item-36",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0147",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        1,
+        33,
+        28,
+        5
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      33,
+      28,
+      5,
+      1
+    ]
+  },
+  {
+    "task_id": "task-12026-0148",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-14 again.",
+    "payload": {
+      "key": "shared-14",
+      "field": "price",
+      "value": 14
+    },
+    "answer": 14,
+    "memory_key": "shared-14"
+  },
+  {
+    "task_id": "task-12026-0149",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-14; the stored value is stale.",
+    "payload": {
+      "key": "shared-14",
+      "field": "price",
+      "value": 54,
+      "old_value": 42
+    },
+    "answer": 54,
+    "memory_key": "shared-14",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0150",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 7 and 34.",
+    "payload": {
+      "a": 7,
+      "b": 34,
+      "op": "add"
+    },
+    "answer": 41
+  },
+  {
+    "task_id": "task-12026-0151",
+    "kind": "calc_product",
+    "description": "Compute the product of 10 and 9; do not retrieve a record.",
+    "payload": {
+      "a": 10,
+      "b": 9,
+      "op": "mul"
+    },
+    "answer": 90
+  },
+  {
+    "task_id": "task-12026-0152",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        97,
+        29,
+        47,
+        7,
+        72
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      7,
+      29,
+      47,
+      72,
+      97
+    ]
+  },
+  {
+    "task_id": "task-12026-0153",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-481.",
+    "payload": {
+      "key": "user-481",
+      "field": "tier",
+      "value": "basic"
+    },
+    "answer": "basic",
+    "memory_key": "user-481"
+  },
+  {
+    "task_id": "task-12026-0154",
+    "kind": "two_step",
+    "description": "Look up the base price for item-99, then calculate a discount of 0.20.",
+    "payload": {
+      "key": "item-99",
+      "field": "price",
+      "value": 68,
+      "rate": 0.2,
+      "op": "discount"
+    },
+    "answer": 54.4,
+    "memory_key": "item-99"
+  },
+  {
+    "task_id": "task-12026-0155",
+    "kind": "retry_calc",
+    "description": "Compute 28 divided by 1; a transient failure may require retrying.",
+    "payload": {
+      "a": 28,
+      "b": 1,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 28.0
+  },
+  {
+    "task_id": "task-12026-0156",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-83; cached data may be stale.",
+    "payload": {
+      "key": "item-83",
+      "field": "price",
+      "value": 87,
+      "old_value": 34
+    },
+    "answer": 87,
+    "memory_key": "item-83",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0157",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        48,
+        26,
+        50,
+        29
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      50,
+      48,
+      29,
+      26
+    ]
+  },
+  {
+    "task_id": "task-12026-0158",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-15 again.",
+    "payload": {
+      "key": "shared-15",
+      "field": "price",
+      "value": 44
+    },
+    "answer": 44,
+    "memory_key": "shared-15"
+  },
+  {
+    "task_id": "task-12026-0159",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-15; the stored value is stale.",
+    "payload": {
+      "key": "shared-15",
+      "field": "price",
+      "value": 88,
+      "old_value": 10
+    },
+    "answer": 88,
+    "memory_key": "shared-15",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0160",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 61 and 22.",
+    "payload": {
+      "a": 61,
+      "b": 22,
+      "op": "add"
+    },
+    "answer": 83
+  },
+  {
+    "task_id": "task-12026-0161",
+    "kind": "calc_product",
+    "description": "Compute the product of 2 and 9; do not retrieve a record.",
+    "payload": {
+      "a": 2,
+      "b": 9,
+      "op": "mul"
+    },
+    "answer": 18
+  },
+  {
+    "task_id": "task-12026-0162",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        85,
+        68,
+        56,
+        48,
+        24
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      85,
+      68,
+      56,
+      48,
+      24
+    ]
+  },
+  {
+    "task_id": "task-12026-0163",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-261.",
+    "payload": {
+      "key": "user-261",
+      "field": "tier",
+      "value": "pro"
+    },
+    "answer": "pro",
+    "memory_key": "user-261"
+  },
+  {
+    "task_id": "task-12026-0164",
+    "kind": "two_step",
+    "description": "Look up the base price for item-66, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-66",
+      "field": "price",
+      "value": 55,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 49.5,
+    "memory_key": "item-66"
+  },
+  {
+    "task_id": "task-12026-0165",
+    "kind": "retry_calc",
+    "description": "Compute 13 divided by 9; a transient failure may require retrying.",
+    "payload": {
+      "a": 13,
+      "b": 9,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 1.444444
+  },
+  {
+    "task_id": "task-12026-0166",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-90; cached data may be stale.",
+    "payload": {
+      "key": "item-90",
+      "field": "price",
+      "value": 89,
+      "old_value": 42
+    },
+    "answer": 89,
+    "memory_key": "item-90",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0167",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        44,
+        28,
+        50,
+        45
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      50,
+      45,
+      44,
+      28
+    ]
+  },
+  {
+    "task_id": "task-12026-0168",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-16 again.",
+    "payload": {
+      "key": "shared-16",
+      "field": "price",
+      "value": 18
+    },
+    "answer": 18,
+    "memory_key": "shared-16"
+  },
+  {
+    "task_id": "task-12026-0169",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-16; the stored value is stale.",
+    "payload": {
+      "key": "shared-16",
+      "field": "price",
+      "value": 86,
+      "old_value": 23
+    },
+    "answer": 86,
+    "memory_key": "shared-16",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0170",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 33 and 82.",
+    "payload": {
+      "a": 33,
+      "b": 82,
+      "op": "add"
+    },
+    "answer": 115
+  },
+  {
+    "task_id": "task-12026-0171",
+    "kind": "calc_product",
+    "description": "Compute the product of 8 and 10; do not retrieve a record.",
+    "payload": {
+      "a": 8,
+      "b": 10,
+      "op": "mul"
+    },
+    "answer": 80
+  },
+  {
+    "task_id": "task-12026-0172",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        87,
+        68,
+        57,
+        6,
+        44
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      6,
+      44,
+      57,
+      68,
+      87
+    ]
+  },
+  {
+    "task_id": "task-12026-0173",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-246.",
+    "payload": {
+      "key": "user-246",
+      "field": "tier",
+      "value": "basic"
+    },
+    "answer": "basic",
+    "memory_key": "user-246"
+  },
+  {
+    "task_id": "task-12026-0174",
+    "kind": "two_step",
+    "description": "Look up the base price for item-33, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-33",
+      "field": "price",
+      "value": 64,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 57.6,
+    "memory_key": "item-33"
+  },
+  {
+    "task_id": "task-12026-0175",
+    "kind": "retry_calc",
+    "description": "Compute 50 divided by 7; a transient failure may require retrying.",
+    "payload": {
+      "a": 50,
+      "b": 7,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 7.142857
+  },
+  {
+    "task_id": "task-12026-0176",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-14; cached data may be stale.",
+    "payload": {
+      "key": "item-14",
+      "field": "price",
+      "value": 84,
+      "old_value": 44
+    },
+    "answer": 84,
+    "memory_key": "item-14",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0177",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        36,
+        42,
+        9,
+        15
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      42,
+      36,
+      15,
+      9
+    ]
+  },
+  {
+    "task_id": "task-12026-0178",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-17 again.",
+    "payload": {
+      "key": "shared-17",
+      "field": "price",
+      "value": 45
+    },
+    "answer": 45,
+    "memory_key": "shared-17"
+  },
+  {
+    "task_id": "task-12026-0179",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-17; the stored value is stale.",
+    "payload": {
+      "key": "shared-17",
+      "field": "price",
+      "value": 77,
+      "old_value": 27
+    },
+    "answer": 77,
+    "memory_key": "shared-17",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0180",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 13 and 61.",
+    "payload": {
+      "a": 13,
+      "b": 61,
+      "op": "add"
+    },
+    "answer": 74
+  },
+  {
+    "task_id": "task-12026-0181",
+    "kind": "calc_product",
+    "description": "Compute the product of 6 and 9; do not retrieve a record.",
+    "payload": {
+      "a": 6,
+      "b": 9,
+      "op": "mul"
+    },
+    "answer": 54
+  },
+  {
+    "task_id": "task-12026-0182",
+    "kind": "sort",
+    "description": "Order the values from smallest to largest.",
+    "payload": {
+      "values": [
+        96,
+        19,
+        48,
+        96,
+        89
+      ],
+      "order": "ascending"
+    },
+    "answer": [
+      19,
+      48,
+      89,
+      96,
+      96
+    ]
+  },
+  {
+    "task_id": "task-12026-0183",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-981.",
+    "payload": {
+      "key": "user-981",
+      "field": "tier",
+      "value": "enterprise"
+    },
+    "answer": "enterprise",
+    "memory_key": "user-981"
+  },
+  {
+    "task_id": "task-12026-0184",
+    "kind": "two_step",
+    "description": "Look up the base price for item-37, then calculate a discount of 0.10.",
+    "payload": {
+      "key": "item-37",
+      "field": "price",
+      "value": 79,
+      "rate": 0.1,
+      "op": "discount"
+    },
+    "answer": 71.1,
+    "memory_key": "item-37"
+  },
+  {
+    "task_id": "task-12026-0185",
+    "kind": "retry_calc",
+    "description": "Compute 46 divided by 4; a transient failure may require retrying.",
+    "payload": {
+      "a": 46,
+      "b": 4,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 11.5
+  },
+  {
+    "task_id": "task-12026-0186",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-23; cached data may be stale.",
+    "payload": {
+      "key": "item-23",
+      "field": "price",
+      "value": 83,
+      "old_value": 15
+    },
+    "answer": 83,
+    "memory_key": "item-23",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0187",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        36,
+        41,
+        35,
+        32
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      41,
+      36,
+      35,
+      32
+    ]
+  },
+  {
+    "task_id": "task-12026-0188",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-18 again.",
+    "payload": {
+      "key": "shared-18",
+      "field": "price",
+      "value": 50
+    },
+    "answer": 50,
+    "memory_key": "shared-18"
+  },
+  {
+    "task_id": "task-12026-0189",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-18; the stored value is stale.",
+    "payload": {
+      "key": "shared-18",
+      "field": "price",
+      "value": 93,
+      "old_value": 47
+    },
+    "answer": 93,
+    "memory_key": "shared-18",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0190",
+    "kind": "calc_add",
+    "description": "Calculate the sum of 48 and 84.",
+    "payload": {
+      "a": 48,
+      "b": 84,
+      "op": "add"
+    },
+    "answer": 132
+  },
+  {
+    "task_id": "task-12026-0191",
+    "kind": "calc_product",
+    "description": "Compute the product of 12 and 6; do not retrieve a record.",
+    "payload": {
+      "a": 12,
+      "b": 6,
+      "op": "mul"
+    },
+    "answer": 72
+  },
+  {
+    "task_id": "task-12026-0192",
+    "kind": "sort",
+    "description": "Order the values from largest to smallest.",
+    "payload": {
+      "values": [
+        92,
+        2,
+        12,
+        37,
+        34
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      92,
+      37,
+      34,
+      12,
+      2
+    ]
+  },
+  {
+    "task_id": "task-12026-0193",
+    "kind": "lookup",
+    "description": "Find the current subscription tier for user-172.",
+    "payload": {
+      "key": "user-172",
+      "field": "tier",
+      "value": "basic"
+    },
+    "answer": "basic",
+    "memory_key": "user-172"
+  },
+  {
+    "task_id": "task-12026-0194",
+    "kind": "two_step",
+    "description": "Look up the base price for item-79, then calculate a discount of 0.25.",
+    "payload": {
+      "key": "item-79",
+      "field": "price",
+      "value": 83,
+      "rate": 0.25,
+      "op": "discount"
+    },
+    "answer": 62.25,
+    "memory_key": "item-79"
+  },
+  {
+    "task_id": "task-12026-0195",
+    "kind": "retry_calc",
+    "description": "Compute 35 divided by 6; a transient failure may require retrying.",
+    "payload": {
+      "a": 35,
+      "b": 6,
+      "op": "div",
+      "fail_first": true
+    },
+    "answer": 5.833333
+  },
+  {
+    "task_id": "task-12026-0196",
+    "kind": "fresh_lookup",
+    "description": "Find the updated price for item-94; cached data may be stale.",
+    "payload": {
+      "key": "item-94",
+      "field": "price",
+      "value": 75,
+      "old_value": 40
+    },
+    "answer": 75,
+    "memory_key": "item-94",
+    "requires_fresh": true
+  },
+  {
+    "task_id": "task-12026-0197",
+    "kind": "verify_sort",
+    "description": "Sort the values in descending order and verify the proposed answer.",
+    "payload": {
+      "values": [
+        42,
+        30,
+        39,
+        32
+      ],
+      "order": "descending"
+    },
+    "answer": [
+      42,
+      39,
+      32,
+      30
+    ]
+  },
+  {
+    "task_id": "task-12026-0198",
+    "kind": "repeat_lookup",
+    "description": "Look up the current price for shared-19 again.",
+    "payload": {
+      "key": "shared-19",
+      "field": "price",
+      "value": 45
+    },
+    "answer": 45,
+    "memory_key": "shared-19"
+  },
+  {
+    "task_id": "task-12026-0199",
+    "kind": "stale_lookup",
+    "description": "Find the updated price for shared-19; the stored value is stale.",
+    "payload": {
+      "key": "shared-19",
+      "field": "price",
+      "value": 76,
+      "old_value": 33
+    },
+    "answer": 76,
+    "memory_key": "shared-19",
+    "requires_fresh": true
+  }
+]
